@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr"><head>
+
+<html dir="ltr" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>About Pirate Academy | Hana Bouafif, Founder</title>
@@ -250,23 +251,59 @@
 #drawer a.btn-block{width:auto;margin:12px 20px 16px;display:flex;color:#fff;border-bottom:0}
 .skip{left:auto!important;inset-inline-start:0;transform:translateY(-130%)}.skip:focus{transform:none}
 .h-form .hp{left:auto;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+</style><style>
+/* v3: credentials, story, mobile fixes */
+.a-profile{display:grid;gap:28px;align-items:center}
+@media(min-width:860px){.a-profile{grid-template-columns:260px 1fr;gap:48px}}
+.a-photo{width:100%;max-width:260px;margin:auto;aspect-ratio:1/1;object-fit:cover;border-radius:22px;box-shadow:var(--shadow)}
+.a-role{color:var(--coral);font-weight:800;margin:6px 0 14px;letter-spacing:.01em}
+.a-hl{display:grid;gap:14px;margin-top:20px}
+@media(min-width:640px){.a-hl{grid-template-columns:repeat(3,1fr)}}
+.a-hl div{background:#fff;border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:14px;padding:16px}
+.a-hl div:nth-child(2){border-top-color:var(--coral)}.a-hl div:nth-child(3){border-top-color:var(--gold)}
+.a-hl b{display:block;color:var(--brand);margin-bottom:4px}.a-hl span{color:var(--muted);font-size:.93rem;line-height:1.5;display:block}
+.a-langs{margin-top:14px;color:var(--muted);font-weight:600}
+.a-cert{display:grid;gap:28px;align-items:center}
+@media(min-width:860px){.a-cert{grid-template-columns:.85fr 1.15fr;gap:52px}}
+.a-cert a.cert-img{display:block;max-width:400px;margin:auto;border-radius:10px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.a-cert a.cert-img img{width:100%;display:block}
+.a-cert dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:16px 0}
+.a-cert dt{font-weight:800;color:var(--brand)}.a-cert dd{margin:0;color:var(--ink)}
+.a-cert .note{font-size:.9rem;color:var(--muted)}
+.a-other{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
+.a-other li::before{content:"\2713";color:var(--brand);font-weight:800;margin-inline-end:8px}
+.a-steps{display:grid;gap:16px}
+@media(min-width:760px){.a-steps{grid-template-columns:repeat(2,1fr)}}
+.a-steps .h-tile h3{color:var(--brand);font-size:1.1rem}
+.a-steps .h-tile p{color:var(--ink)}
+.h-founder .f-photo{max-width:300px;aspect-ratio:1/1;object-fit:cover}
+.f-badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:8px 14px;font-size:.9rem;font-weight:700;margin:0 0 16px}
+.f-badge:hover{color:#fff;background:rgba(255,255,255,.18)}
+/* mobile robustness */
+footer.site-f .f-grid{padding-left:20px;padding-right:20px}
+footer.site-f .f-bottom{padding-left:20px;padding-right:20px}
+
+html,body{overflow-x:hidden}
+footer.site-f .social{flex-wrap:wrap}
+@media(max-width:640px){
+ .lang{min-height:36px;padding:4px 10px;font-size:.8rem;white-space:nowrap}
+ .brand .name span{font-size:.62rem}
+ footer.site-f .f-grid{grid-template-columns:1fr 1fr;gap:20px}
+ footer.site-f .f-grid>div:first-child{grid-column:1/-1}
+ section{padding:44px 0}
+}
 </style></head><body><a class="skip" href="#main">Skip to main content</a>
 <header class="site"><div class="nav">
 <a aria-label="Pirate Academy home" class="brand" href="index.html"><picture><source srcset="./pa-logo.webp" type="image/webp"/><img alt="Pirate Academy logo" height="60" src="./pa-logo.png" width="40"/></picture><span class="name"><b>Pirate Academy</b><span>Cyber Seas of Knowledge</span></span></a>
-<nav aria-label="Primary" class="nav-links"><a href="index.html">Home</a><a href="workshops.html">Workshops</a><a href="about.html" class="active" aria-current="page">About</a><a href="resources.html">Free Resources</a><a href="index.html#contact">Contact</a></nav>
+<nav aria-label="Primary" class="nav-links"><a href="index.html">Home</a><a href="workshops.html">Workshops</a><a aria-current="page" class="active" href="about.html">About</a><a href="resources.html">Free Resources</a><a href="index.html#contact">Contact</a></nav>
 <div class="nav-actions"><a class="btn btn-primary nav-cta" href="index.html#contact">Enquire Now</a><a class="lang" href="about-ar.html" hreflang="ar" lang="ar">🌐 العربية</a>
-<button aria-controls="drawer" aria-expanded="false" aria-label="Open menu" class="menu-btn" id="menuBtn" type="button"><svg fill="none" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div></div>
+<button aria-controls="drawer" aria-expanded="false" aria-label="Open menu" class="menu-btn" id="menuBtn" type="button"><svg fill="none" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div></div>
 <div aria-label="Menu" id="drawer" role="dialog"><a href="index.html">Home</a><a href="workshops.html">Workshops</a><a href="about.html">About</a><a href="resources.html">Free Resources</a><a href="index.html#contact">Contact</a><a class="btn btn-primary btn-block" href="index.html#contact">Enquire Now</a></div>
 </header><main id="main">
-<section class="a-head" aria-labelledby="a-title"><div class="wrap"><span class="eyebrow">About us</span><h1 id="a-title">Guiding families through the cyber seas</h1><p class="lead">With character, wisdom and faith, one conversation at a time.</p></div></section>
-<section aria-labelledby="n-title"><div class="wrap a-name"><div><span class="eyebrow">Our name</span><h2 id="n-title" style="margin-bottom:14px">Why “Pirate Academy”?</h2><p>Pirates sailed uncharted seas with a crew, a code and a compass. Today, our children are sailing seas their parents never had to cross: social media, gaming, group chats and artificial intelligence.</p><p>Pirate Academy prepares young explorers, and the adults who guide them, to navigate these <strong>Cyber Seas of Knowledge</strong> with courage, curiosity and good character. The lock on our ship is a reminder that safety and adventure can travel together.</p></div><img src="pa-logo.png" alt="Pirate Academy logo" width="300" height="450" loading="lazy"/></div></section>
+<section aria-labelledby="a-title" class="a-head"><div class="wrap"><span class="eyebrow">About us</span><h1 id="a-title">Guiding families through the cyber seas</h1><p class="lead">With character, wisdom and faith, one conversation at a time.</p></div></section><section aria-labelledby="p-title"><div class="wrap a-profile"><img alt="Hana Bouafif presenting at a lectern" class="a-photo" height="206" src="hana-speaking.jpg" width="206"/><div><span class="eyebrow">Meet the founder</span><h2 id="p-title">Hana Bouafif</h2><p class="a-role">IT Engineer · Master’s in Cybersecurity · Researcher · Educator</p><p class="lead">Founder of Pirate Academy. Hana combines technical expertise, years of teaching and mentoring, and a values-led approach to help families navigate the digital world with confidence.</p><div class="a-hl"><div><b>Cybersecurity</b><span>Master’s degree in cybersecurity and an IT engineering background.</span></div><div><b>Education &amp; research</b><span>Researcher with tertiary teaching and mentoring experience.</span></div><div><b>Leadership &amp; the brain</b><span>Harvard Medical School programme: The Science of Leadership: The Brain, Resilience and Mindfulness.</span></div></div><p class="a-langs">🌍 Speaks Arabic, French and English</p></div></div></section><section aria-labelledby="c-title" class="h-soft" id="credentials"><div class="wrap a-cert"><a class="cert-img" href="pa-harvard-certificate.jpg" rel="noopener" target="_blank"><img alt="Harvard Medical School Certificate of Completion awarded to Hana Bouafif for The Science of Leadership: The Brain, Resilience, and Mindfulness" height="720" loading="lazy" src="pa-harvard-certificate.jpg" width="518"/></a><div><span class="eyebrow">Qualifications</span><h2 id="c-title">Qualifications &amp; professional development</h2><p class="lead" style="margin-top:10px">Hana keeps learning so that every workshop reflects current research on technology, the brain and wellbeing.</p><dl><dt>Institution</dt><dd>Harvard Medical School</dd><dt>Programme</dt><dd>The Science of Leadership: The Brain, Resilience, and Mindfulness</dd><dt>Format</dt><dd>6-week online executive education program</dd><dt>Dates</dt><dd>September 30 – November 18, 2026</dd><dt>Award</dt><dd>Certificate of Completion</dd></dl><ul class="a-other"><li>Master’s degree in cybersecurity</li><li>IT engineering background</li><li>Researcher, tertiary education and mentoring experience</li></ul><p class="note" style="margin-top:14px">Tap the certificate to view it in full.</p></div></div></section><section aria-labelledby="s-title"><div class="wrap"><div class="h-sec-head"><span class="eyebrow">Hana’s story</span><h2 id="s-title">Why Pirate Academy exists</h2></div><div class="a-steps"><div class="h-tile reveal"><h3>It began at home</h3><p>During COVID, Hana saw families struggling to find a clear plan for a home where everyone was on a device. She knew the feeling: she had fallen into the rabbit hole herself.</p></div><div class="h-tile reveal"><h3>From mentoring to a mission</h3><p>As people sought her advice, she began running workshops for children on programming and online safety, then expanded to parents, schools and libraries.</p></div><div class="h-tile reveal"><h3>Technology, understood from the inside</h3><p>Her cybersecurity training means she knows how apps and platforms are designed, and how to help families stay in control.</p></div><div class="h-tile reveal"><h3>Rooted in faith, open to all</h3><p>Every child is an <em>amanah</em>, a trust in our care: mercy before correction, connection before control. Families of every background are welcome.</p></div></div></div></section>
+<section aria-labelledby="n-title"><div class="wrap a-name"><div><span class="eyebrow">Our name</span><h2 id="n-title" style="margin-bottom:14px">Why “Pirate Academy”?</h2><p>Pirates sailed uncharted seas with a crew, a code and a compass. Today, our children are sailing seas their parents never had to cross: social media, gaming, group chats and artificial intelligence.</p><p>Pirate Academy prepares young explorers, and the adults who guide them, to navigate these <strong>Cyber Seas of Knowledge</strong> with courage, curiosity and good character. The lock on our ship is a reminder that safety and adventure can travel together.</p></div><img alt="Pirate Academy logo" height="450" loading="lazy" src="pa-logo.png" width="300"/></div></section>
 <section class="h-soft a-pmv"><div class="wrap h-grid3"><div class="h-tile reveal"><h3>Our purpose</h3><p>To help children and families use technology with wisdom, confidence and values.</p></div><div class="h-tile reveal"><h3>Our mission</h3><p>To deliver practical workshops and resources that combine what we know about the developing brain with lasting values, for families, schools and libraries.</p></div><div class="h-tile reveal"><h3>Our vision</h3><p>A generation of digital citizens who do the right thing online, even when no adult is watching.</p></div></div></section>
-<section aria-labelledby="s-title"><div class="wrap a-story">
-<aside><img src="hana-founder-web.jpg" alt="Hana Bouafif, founder of Pirate Academy" width="700" height="875" loading="lazy"/>
-<div class="a-card"><h3>Background & credentials</h3><ul><li>IT engineering background</li><li>Master’s degree in cybersecurity</li><li>Researcher</li><li>Tertiary education & mentoring experience</li><li>Harvard Medical School certificate: The Science of Leadership: The Brain, Resilience and Mindfulness</li></ul></div>
-<div class="a-card"><h3>Languages</h3><p style="margin:0;color:var(--muted)">Arabic · French · English</p></div></aside>
-<div><span class="eyebrow">Meet the founder</span><h2 id="s-title">Hana Bouafif</h2><p style="color:var(--coral);font-weight:700;margin:6px 0 16px">Founder · IT & Cybersecurity Engineer · Mum</p><p class="lead" style="margin-bottom:28px">Behind Pirate Academy is a dedicated mentor whose passion for empowering families is rooted in her own experience and expertise. Her journey combines personal challenge, diverse cultures and a deep commitment to faith-based family support.</p><div class="a-chapter reveal"><h3>It began at home</h3><p>Pirate Academy started during COVID. With everyone at home on a device, I watched families around me struggle to find a clear strategy for their own household. I understood that struggle personally: I had fallen into the rabbit hole myself, and I knew how easily screens can take more than we intend to give.</p></div><div class="a-chapter reveal"><h3>From mentoring to a mission</h3><p>Through years of work in tertiary education and mentoring, people began coming to me for advice. I started with workshops for children on programming, online safety and more, and soon expanded to support parents, schools and libraries. Throughout this journey, my commitment has stayed the same: to support families on their path towards digital growth and connection.</p></div><div class="a-chapter reveal"><h3>A technical foundation</h3><p>My background is in IT engineering. I hold a master’s degree in cybersecurity and have worked as a researcher, so I understand how the apps and platforms our children use are designed. I keep learning, and most recently I earned a certificate from Harvard Medical School in “The Science of Leadership: The Brain, Resilience and Mindfulness”.</p></div><div class="a-chapter reveal"><h3>Bridging cultures</h3><p>I speak Arabic, French and English. This helps me bridge cultural divides and offer support that resonates across different communities, whether I’m speaking with a family at home, a school community or a public library audience.</p></div><div class="a-chapter reveal"><h3>Rooted in faith</h3><p>My faith teaches me that every child is an <em>amanah</em>, a trust placed in our care. That belief shapes everything at Pirate Academy: mercy before correction, connection before control, and character before rules. We welcome families of every background and build on the values they already hold.</p></div></div>
-</div></section>
+
 <section class="h-band"><div class="wrap"><p class="a-promise">“Technology is not the enemy. Our goal is to raise children who can navigate it with wisdom, courage and character.”<small>Hana Bouafif, Founder of Pirate Academy</small></p></div></section>
 <section><div class="wrap center"><h2>Ready to start the conversation?</h2><p class="lead" style="margin:10px auto 0">Bring Pirate Academy to your family, school or library.</p><div class="h-cta" style="justify-content:center;margin-top:20px"><a class="btn btn-primary btn-lg" href="workshops.html">Explore Workshops</a><a class="btn btn-ghost btn-lg" href="index.html#contact">Enquire Now</a></div></div></section>
 </main><footer class="site-f"><div class="wrap f-grid"><div>

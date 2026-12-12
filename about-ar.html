@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl"><head>
+
+<html dir="rtl" lang="ar"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>من نحن | هناء بوعفيف، مؤسِّسة Pirate Academy</title>
@@ -253,23 +254,59 @@
 #drawer a.btn-block{width:auto;margin:12px 20px 16px;display:flex;color:#fff;border-bottom:0}
 .skip{left:auto!important;inset-inline-start:0;transform:translateY(-130%)}.skip:focus{transform:none}
 .h-form .hp{left:auto;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+</style><style>
+/* v3: credentials, story, mobile fixes */
+.a-profile{display:grid;gap:28px;align-items:center}
+@media(min-width:860px){.a-profile{grid-template-columns:260px 1fr;gap:48px}}
+.a-photo{width:100%;max-width:260px;margin:auto;aspect-ratio:1/1;object-fit:cover;border-radius:22px;box-shadow:var(--shadow)}
+.a-role{color:var(--coral);font-weight:800;margin:6px 0 14px;letter-spacing:.01em}
+.a-hl{display:grid;gap:14px;margin-top:20px}
+@media(min-width:640px){.a-hl{grid-template-columns:repeat(3,1fr)}}
+.a-hl div{background:#fff;border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:14px;padding:16px}
+.a-hl div:nth-child(2){border-top-color:var(--coral)}.a-hl div:nth-child(3){border-top-color:var(--gold)}
+.a-hl b{display:block;color:var(--brand);margin-bottom:4px}.a-hl span{color:var(--muted);font-size:.93rem;line-height:1.5;display:block}
+.a-langs{margin-top:14px;color:var(--muted);font-weight:600}
+.a-cert{display:grid;gap:28px;align-items:center}
+@media(min-width:860px){.a-cert{grid-template-columns:.85fr 1.15fr;gap:52px}}
+.a-cert a.cert-img{display:block;max-width:400px;margin:auto;border-radius:10px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.a-cert a.cert-img img{width:100%;display:block}
+.a-cert dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:16px 0}
+.a-cert dt{font-weight:800;color:var(--brand)}.a-cert dd{margin:0;color:var(--ink)}
+.a-cert .note{font-size:.9rem;color:var(--muted)}
+.a-other{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
+.a-other li::before{content:"\2713";color:var(--brand);font-weight:800;margin-inline-end:8px}
+.a-steps{display:grid;gap:16px}
+@media(min-width:760px){.a-steps{grid-template-columns:repeat(2,1fr)}}
+.a-steps .h-tile h3{color:var(--brand);font-size:1.1rem}
+.a-steps .h-tile p{color:var(--ink)}
+.h-founder .f-photo{max-width:300px;aspect-ratio:1/1;object-fit:cover}
+.f-badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:8px 14px;font-size:.9rem;font-weight:700;margin:0 0 16px}
+.f-badge:hover{color:#fff;background:rgba(255,255,255,.18)}
+/* mobile robustness */
+footer.site-f .f-grid{padding-left:20px;padding-right:20px}
+footer.site-f .f-bottom{padding-left:20px;padding-right:20px}
+
+html,body{overflow-x:hidden}
+footer.site-f .social{flex-wrap:wrap}
+@media(max-width:640px){
+ .lang{min-height:36px;padding:4px 10px;font-size:.8rem;white-space:nowrap}
+ .brand .name span{font-size:.62rem}
+ footer.site-f .f-grid{grid-template-columns:1fr 1fr;gap:20px}
+ footer.site-f .f-grid>div:first-child{grid-column:1/-1}
+ section{padding:44px 0}
+}
 </style></head><body><a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <header class="site"><div class="nav">
 <a aria-label="Pirate Academy home" class="brand" href="index-ar.html"><picture><source srcset="./pa-logo.webp" type="image/webp"/><img alt="Pirate Academy logo" height="60" src="./pa-logo.png" width="40"/></picture><span class="name"><b>Pirate Academy</b><span>بحار المعرفة الرقمية</span></span></a>
-<nav aria-label="Primary" class="nav-links"><a href="index-ar.html">الرئيسية</a><a href="workshops-ar.html">الورشات</a><a href="about-ar.html" class="active" aria-current="page">من نحن</a><a href="resources-ar.html">موارد مجانية</a><a href="index-ar.html#contact">تواصل</a></nav>
+<nav aria-label="Primary" class="nav-links"><a href="index-ar.html">الرئيسية</a><a href="workshops-ar.html">الورشات</a><a aria-current="page" class="active" href="about-ar.html">من نحن</a><a href="resources-ar.html">موارد مجانية</a><a href="index-ar.html#contact">تواصل</a></nav>
 <div class="nav-actions"><a class="btn btn-primary nav-cta" href="index-ar.html#contact">استفسر الآن</a><a class="lang" href="about.html" hreflang="en" lang="en">🌐 English</a>
-<button aria-controls="drawer" aria-expanded="false" aria-label="فتح القائمة" class="menu-btn" id="menuBtn" type="button"><svg fill="none" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div></div>
+<button aria-controls="drawer" aria-expanded="false" aria-label="فتح القائمة" class="menu-btn" id="menuBtn" type="button"><svg fill="none" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div></div>
 <div aria-label="Menu" id="drawer" role="dialog"><a href="index-ar.html">الرئيسية</a><a href="workshops-ar.html">الورشات</a><a href="about-ar.html">من نحن</a><a href="resources-ar.html">موارد مجانية</a><a href="index-ar.html#contact">تواصل</a><a class="btn btn-primary btn-block" href="index-ar.html#contact">استفسر الآن</a></div>
 </header><main id="main">
-<section class="a-head" aria-labelledby="a-title"><div class="wrap"><span class="eyebrow">من نحن</span><h1 id="a-title">نرافق العائلات في بحار العالم الرقمي</h1><p class="lead">بالشخصية والحكمة والإيمان، حواراً بعد حوار.</p></div></section>
-<section aria-labelledby="n-title"><div class="wrap a-name"><div><span class="eyebrow">اسمنا</span><h2 id="n-title" style="margin-bottom:14px">لماذا «أكاديمية القراصنة»؟</h2><p>أبحر القراصنة في بحار مجهولة ومعهم طاقم وميثاق وبوصلة. واليوم يبحر أطفالنا في بحار لم يعرفها آباؤهم من قبل: وسائل التواصل والألعاب ومجموعات الدردشة والذكاء الاصطناعي.</p><p>تُعدّ Pirate Academy المستكشفين الصغار والكبار الذين يرافقونهم للإبحار في <strong>بحار المعرفة الرقمية</strong> بشجاعة وفضول وخُلق حسن. أما القفل على سفينتنا فهو تذكير بأن الأمان والمغامرة يمكن أن يسيرا معاً.</p></div><img src="pa-logo.png" alt="Pirate Academy logo" width="300" height="450" loading="lazy"/></div></section>
+<section aria-labelledby="a-title" class="a-head"><div class="wrap"><span class="eyebrow">من نحن</span><h1 id="a-title">نرافق العائلات في بحار العالم الرقمي</h1><p class="lead">بالشخصية والحكمة والإيمان، حواراً بعد حوار.</p></div></section><section aria-labelledby="p-title"><div class="wrap a-profile"><img alt="هناء بوعفيف تقدّم عرضاً من على المنصة" class="a-photo" height="206" src="hana-speaking.jpg" width="206"/><div><span class="eyebrow">تعرّف على المؤسِّسة</span><h2 id="p-title">هناء بوعفيف</h2><p class="a-role">مهندسة معلوماتية · ماجستير في الأمن السيبراني · باحثة · مربّية</p><p class="lead">مؤسِّسة Pirate Academy. تجمع هناء بين الخبرة التقنية وسنوات من التدريس والإرشاد ونهج قائم على القيم، لمساعدة العائلات على الإبحار في العالم الرقمي بثقة.</p><div class="a-hl"><div><b>الأمن السيبراني</b><span>ماجستير في الأمن السيبراني وخلفية في هندسة المعلوماتية.</span></div><div><b>التعليم والبحث</b><span>باحثة ذات خبرة في التدريس والإرشاد في التعليم العالي.</span></div><div><b>القيادة والدماغ</b><span>برنامج من كلية الطب بجامعة هارفارد: علم القيادة: الدماغ والمرونة واليقظة الذهنية.</span></div></div><p class="a-langs">🌍 تتحدث العربية والفرنسية والإنجليزية</p></div></div></section><section aria-labelledby="c-title" class="h-soft" id="credentials"><div class="wrap a-cert"><a class="cert-img" href="pa-harvard-certificate.jpg" rel="noopener" target="_blank"><img alt="شهادة إتمام من كلية الطب بجامعة هارفارد ممنوحة لهناء بوعفيف في برنامج علم القيادة: الدماغ والمرونة واليقظة الذهنية" height="720" loading="lazy" src="pa-harvard-certificate.jpg" width="518"/></a><div><span class="eyebrow">المؤهلات</span><h2 id="c-title">المؤهلات والتطوير المهني</h2><p class="lead" style="margin-top:10px">تواصل هناء التعلّم لتعكس كل ورشة أحدث الأبحاث حول التكنولوجيا والدماغ والعافية.</p><dl><dt>المؤسسة</dt><dd>كلية الطب بجامعة هارفارد</dd><dt>البرنامج</dt><dd>علم القيادة: الدماغ والمرونة واليقظة الذهنية (The Science of Leadership: The Brain, Resilience, and Mindfulness)</dd><dt>الصيغة</dt><dd>برنامج تعليم تنفيذي عبر الإنترنت لمدة 6 أسابيع</dd><dt>التاريخ</dt><dd>30 سبتمبر – 18 نوفمبر 2026</dd><dt>الشهادة</dt><dd>شهادة إتمام</dd></dl><ul class="a-other"><li>ماجستير في الأمن السيبراني</li><li>خلفية في هندسة المعلوماتية</li><li>باحثة، وخبرة في التعليم العالي والإرشاد</li></ul><p class="note" style="margin-top:14px">اضغط على الشهادة لعرضها كاملة.</p></div></div></section><section aria-labelledby="s-title"><div class="wrap"><div class="h-sec-head"><span class="eyebrow">قصة هناء</span><h2 id="s-title">لماذا وُجدت Pirate Academy</h2></div><div class="a-steps"><div class="h-tile reveal"><h3>البداية من البيت</h3><p>خلال جائحة كوفيد، رأت هناء العائلات تبحث عن خطة واضحة لبيت يستخدم فيه الجميع أجهزتهم. وكانت تعرف هذا الشعور، فقد وقعت هي نفسها في «حفرة الأرنب» الرقمية.</p></div><div class="h-tile reveal"><h3>من الإرشاد إلى رسالة</h3><p>حين بدأ الناس يطلبون نصيحتها، أطلقت ورشات للأطفال في البرمجة والأمان على الإنترنت، ثم توسّعت لتشمل الآباء والمدارس والمكتبات.</p></div><div class="h-tile reveal"><h3>فهم التكنولوجيا من الداخل</h3><p>تكوينها في الأمن السيبراني يجعلها تعرف كيف تُصمَّم التطبيقات والمنصات، وكيف تساعد العائلات على البقاء في موقع التحكّم.</p></div><div class="h-tile reveal"><h3>متجذّرة في الإيمان، منفتحة على الجميع</h3><p>كل طفل <em>أمانة</em> بين أيدينا: الرحمة قبل التصحيح، والتواصل قبل السيطرة. نرحّب بالعائلات من كل الخلفيات.</p></div></div></div></section>
+<section aria-labelledby="n-title"><div class="wrap a-name"><div><span class="eyebrow">اسمنا</span><h2 id="n-title" style="margin-bottom:14px">لماذا «أكاديمية القراصنة»؟</h2><p>أبحر القراصنة في بحار مجهولة ومعهم طاقم وميثاق وبوصلة. واليوم يبحر أطفالنا في بحار لم يعرفها آباؤهم من قبل: وسائل التواصل والألعاب ومجموعات الدردشة والذكاء الاصطناعي.</p><p>تُعدّ Pirate Academy المستكشفين الصغار والكبار الذين يرافقونهم للإبحار في <strong>بحار المعرفة الرقمية</strong> بشجاعة وفضول وخُلق حسن. أما القفل على سفينتنا فهو تذكير بأن الأمان والمغامرة يمكن أن يسيرا معاً.</p></div><img alt="Pirate Academy logo" height="450" loading="lazy" src="pa-logo.png" width="300"/></div></section>
 <section class="h-soft a-pmv"><div class="wrap h-grid3"><div class="h-tile reveal"><h3>غايتنا</h3><p>أن نساعد الأطفال والعائلات على استخدام التكنولوجيا بحكمة وثقة وقيم.</p></div><div class="h-tile reveal"><h3>رسالتنا</h3><p>تقديم ورشات وموارد عملية تجمع بين ما نعرفه عن نموّ الدماغ والقيم الراسخة، للعائلات والمدارس والمكتبات.</p></div><div class="h-tile reveal"><h3>رؤيتنا</h3><p>جيل من المواطنين الرقميين يفعلون الصواب على الإنترنت، حتى عندما لا يراقبهم أحد.</p></div></div></section>
-<section aria-labelledby="s-title"><div class="wrap a-story">
-<aside><img src="hana-founder-web.jpg" alt="هناء بوعفيف، مؤسِّسة Pirate Academy" width="700" height="875" loading="lazy"/>
-<div class="a-card"><h3>الخلفية والمؤهلات</h3><ul><li>خلفية في هندسة المعلوماتية</li><li>ماجستير في الأمن السيبراني</li><li>باحثة</li><li>خبرة في التعليم العالي والإرشاد</li><li>شهادة من كلية الطب بجامعة هارفارد: علم القيادة: الدماغ والمرونة واليقظة الذهنية</li></ul></div>
-<div class="a-card"><h3>اللغات</h3><p style="margin:0;color:var(--muted)">العربية · الفرنسية · الإنجليزية</p></div></aside>
-<div><span class="eyebrow">تعرّف على المؤسِّسة</span><h2 id="s-title">هناء بوعفيف</h2><p style="color:var(--coral);font-weight:700;margin:6px 0 16px">المؤسِّسة · مهندسة معلوماتية وأمن سيبراني · أم</p><p class="lead" style="margin-bottom:28px">وراء Pirate Academy مرشدة متفانية ينبع شغفها بتمكين العائلات من تجربتها الشخصية وخبرتها. تجمع رحلتها بين التحديات الشخصية والثقافات المتنوعة والتزام عميق بدعم الأسرة انطلاقاً من الإيمان.</p><div class="a-chapter reveal"><h3>البداية من البيت</h3><p>بدأت Pirate Academy خلال جائحة كوفيد. ومع بقاء الجميع في البيت أمام أجهزتهم، رأيت العائلات من حولي تبحث عن استراتيجية واضحة لبيوتها. وقد فهمت هذا الصراع شخصياً، فقد وقعت أنا نفسي في «حفرة الأرنب» الرقمية، وأدركت كم يسهل أن تأخذ الشاشات منّا أكثر مما نريد أن نعطي.</p></div><div class="a-chapter reveal"><h3>من الإرشاد إلى رسالة</h3><p>خلال سنوات عملي في التعليم العالي والإرشاد، بدأ الناس يلجؤون إليّ طلباً للنصيحة. بدأت بورشات للأطفال في البرمجة والأمان على الإنترنت وغيرها، ثم توسّعت سريعاً لأدعم الآباء والمدارس والمكتبات. وطوال هذه الرحلة بقي التزامي ثابتاً: أن أرافق العائلات في طريقها نحو النموّ الرقمي والتواصل.</p></div><div class="a-chapter reveal"><h3>أساس تقني متين</h3><p>خلفيتي في هندسة المعلوماتية، وأحمل شهادة ماجستير في الأمن السيبراني، وعملت باحثة، لذلك أفهم كيف تُصمَّم التطبيقات والمنصات التي يستخدمها أطفالنا. وما زلت أتعلّم باستمرار، وكان آخر إنجازاتي الحصول على شهادة من كلية الطب بجامعة هارفارد في «علم القيادة: الدماغ والمرونة واليقظة الذهنية».</p></div><div class="a-chapter reveal"><h3>جسر بين الثقافات</h3><p>أتحدّث العربية والفرنسية والإنجليزية، وهذا يساعدني على بناء الجسور بين الثقافات وتقديم دعم يلامس مجتمعات مختلفة، سواء كنت أتحدّث مع عائلة في بيتها أو مجتمع مدرسي أو جمهور في مكتبة عامة.</p></div><div class="a-chapter reveal"><h3>متجذّرة في الإيمان</h3><p>يعلّمني إيماني أن كل طفل <em>أمانة</em> بين أيدينا. وهذا ما يوجّه كل شيء في Pirate Academy: الرحمة قبل التصحيح، والتواصل قبل السيطرة، والشخصية قبل القواعد. نرحّب بالعائلات من كل الخلفيات، ونبني على القيم التي تحملها أصلاً.</p></div></div>
-</div></section>
+
 <section class="h-band"><div class="wrap"><p class="a-promise">«التكنولوجيا ليست العدوّ. هدفنا أن نربّي أطفالاً قادرين على الإبحار فيها بحكمة وشجاعة وخُلق.»<small>هناء بوعفيف، مؤسِّسة Pirate Academy</small></p></div></section>
 <section><div class="wrap center"><h2>هل أنت مستعد لبدء الحوار؟</h2><p class="lead" style="margin:10px auto 0">اجعل Pirate Academy جزءاً من عائلتك أو مدرستك أو مكتبتك.</p><div class="h-cta" style="justify-content:center;margin-top:20px"><a class="btn btn-primary btn-lg" href="workshops-ar.html">تصفّح الورشات</a><a class="btn btn-ghost btn-lg" href="index-ar.html#contact">استفسر الآن</a></div></div></section>
 </main><footer class="site-f"><div class="wrap f-grid"><div>
